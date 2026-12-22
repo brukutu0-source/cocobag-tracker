@@ -1,5 +1,5 @@
 // Keeps the Coco Bag Trial Tracker working offline once it has been opened.
-const CACHE = "cocobag-tracker-v1";
+const CACHE = "cocobag-tracker-v3";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "./index.html"])).then(() => self.skipWaiting()));
 });
